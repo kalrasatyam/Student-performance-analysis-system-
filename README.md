@@ -23,7 +23,7 @@ A Python-based console application to manage and analyse student academic perfor
 | ≥ 40    | D     |
 | < 40    | F     |
 
-## How to Run
+## How to run
 
 ```bash
 python main.py
